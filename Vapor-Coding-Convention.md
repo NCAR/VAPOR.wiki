@@ -30,26 +30,27 @@ Source Files
   #endif
   ```
 5. Any public class should generally be declared in its own header file, and defined in its own source file. **The class name and file names should match, including case.** Use camel case for naming (first letter of each word capitalized, e.g. `ThisIsMySuperCoolClass`). The file name should be in a directory whose name matches the name space. There are several exceptions to this rule:
-  1. Templated classes and template specialization often require the implementation of the class to be broken into pieces. Sometimes a specialization is placed in a header with a different name.
-  2. Many VAPOR features are not encapsulated in classes. Functions may be collected by purpose or co-located with associated class.
-  3. Groups of small, related classes may be grouped in the same file.
+
+   1. Templated classes and template specialization often require the implementation of the class to be broken into pieces. Sometimes a specialization is placed in a header with a different name.
+   2. Many VAPOR features are not encapsulated in classes. Functions may be collected by purpose or co-located with associated class.
+   3. Groups of small, related classes may be grouped in the same file.
 
 6. Include statements should be ordered with system/external dependencies first, and local dependencies last. The rationale for this is that if there are compilation conflicts the compiler will report the error in the "local" file.
 7. The indentation follows the Allman style. The curly brace (scope delimiter) for a block is placed on the line following the prototype or control statement and is indented with the outer scope (i.e. the curly brace does not line up with the code in the block). Conditional clauses (including loop conditionals such as `for` and `while`) must be in braces below the conditional. That is, instead of
 
-  ```C++
-  if (test) {clause; }
-  ```
+   ```C++
+   if (test) {clause; }
+   ```
 	
-  use
+   use
 	
-  ```C++
-  if (test) 
-  {
-    clause; 
-  } 
-  ```
-  The rational for this requirement is to make it obvious whether the clause is executed when stepping through the code with the debugger. The one exception to this rule is when the clause contains a control-flow statement with obvious side effects such as return or break.
+   ```C++
+   if (test) 
+   {
+     clause; 
+   } 
+   ```
+   The rational for this requirement is to make it obvious whether the clause is executed when stepping through the code with the debugger. The one exception to this rule is when the clause contains a control-flow statement with obvious side effects such as return or break.
   
 8. Limit all lines to 80 characters whenever possible. Avoid deeply nested clauses and limit the number of lines in function/method to approximately one "page".
 Use two space indentation or tabs. Be consistent throughout the file.
@@ -57,7 +58,13 @@ Use two space indentation or tabs. Be consistent throughout the file.
 Name Spaces
 ============
 1. VAPOR has several namespaces. The declaration of each namespace should be on its own line, and the code inside the namespace bracket should not be indented.
-2. References to classes and functions should be fully qualified with the namespace. This make it easier to establish classes and functions from different packages and to find source and documentation for the referenced class. The global `using namespace` statement should be avoided. Instead for convenience use: `using namespace::name`. For example: `using std::vector`.
+2. References to classes and functions should be fully qualified with the namespace. This make it easier to establish classes and functions from different packages and to find source and documentation for the referenced class. The global `using namespace` statement should be avoided. Instead for convenience use:
+
+   `using namespace::name`
+
+   For example:
+
+   `using std::vector`
   
 
 Classes
