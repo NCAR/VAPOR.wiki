@@ -113,4 +113,3 @@ The following describes how files and objects are named in the GUI.
 Misc.
 ==== 
 1. Whenever possible, use templates to resolve data types like float, double, or vectors to make code as flexible as possible.
-2. (Do we want to enforce fixed width integer/floats?)
