@@ -1,6 +1,4 @@
 # VAPOR Coding Convention
-Note: this is the [VAPOR](https://www.vapor.ucar.edu/) coding convention formatted using Markdown. The official wiki page for this convention could be found [here](https://wiki.ucar.edu/pages/viewpage.action?pageId=330997517). 
-
 
 To improve readability and consistency in the code, we have adopted the following coding conventions. Many of these conventions are adapted from the those of the VTK and VTK-m project.
 
