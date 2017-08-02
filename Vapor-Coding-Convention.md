@@ -68,7 +68,7 @@ Name Spaces
 Classes
 =======
 1. Use only alphanumeric characters in names. Use capitalization to demarcate words within a name (camel case). The exception is preprocessor macros and constant numbers that are, by convention, represented in all caps and a single underscore to demarcate words.
-2. All public class methods and members should use camel case. E.g. `GetValue()`.
+2. All public class methods and members should use PascalCase. E.g. `GetValue()`.
 3. All private class method and members should be prefixed with an underscore, have a lower-case first letter, and use camel case for subsequent words. E.g. `_getValue()`.
 4. Classes are documented with Doxygen-style comments before classes, methods, and functions.
 5. Exposed classes should not have public instance variables outside of exceptional situations. Access is given by convention through methods with names starting with Set and Get or through overloaded operators.
