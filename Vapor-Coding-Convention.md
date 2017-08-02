@@ -111,3 +111,5 @@ The following describes how files and objects are named in the GUI.
 Misc.
 ==== 
 1. Whenever possible, use templates to resolve data types like float, double, or vectors to make code as flexible as possible.
+
+2. Report errors with MyBase and return negative integer on failure. For minor failures that do not need to be reported, can return boolean with True meaning success.
