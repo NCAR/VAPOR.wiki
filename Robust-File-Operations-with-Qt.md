@@ -10,6 +10,7 @@ Users then don't have to deal with surprises such as "where is my saved image?"
   - the specified file/directory does not exist;
   - the specified file/directory has a wrong type (e.g., user selects a file while you're expecting a directory, or vice versa);
   - the specified file/directory is not readable.
+  - the specified directory is not executable, thus cannot read into it.
 - If it's a write operation, then the following steps can go wrong:
   - the specified file/directory does not exist;
   - the specified file/directory has a wrong type (e.g., user selects a file while you're expecting a directory, or vice versa);
