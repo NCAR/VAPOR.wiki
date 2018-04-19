@@ -15,6 +15,7 @@ Users then don't have to deal with surprises such as "where is my saved image?"
   - the specified file/directory has a wrong type (e.g. user selects a file while you're expecting a directory, or vice versa);
   - the specified file/directory is not writable.
   - the specified file does not have the correct suffix.
+- If it's a read AND write operation (e.g., session file), then all the steps above are prone to mistakes.
 
 ## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
