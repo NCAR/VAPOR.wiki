@@ -16,7 +16,7 @@ Users then don't have to deal with surprises such as "where is my saved image?"
   - the specified file/directory is not writable.
   - the specified file does not have the correct suffix.
 
-## What infrastructure does QT have?
+## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
 It then becomes the developer's responsibility to make sure a file operation does *not* go wrong. 
 Here is a list of `QFileInfo` member functions that are particularly useful to examine the pitfalls in 
@@ -27,3 +27,6 @@ Here is a list of `QFileInfo` member functions that are particularly useful to e
 - `bool QFileInfo::isReadable() const`
 - `bool QFileInfo::isWritable() const`
 - `QString QFileInfo::suffix() const`
+
+## Robust file read in practice
+We demonstrate a robust file read in the following code snippet. 
