@@ -8,14 +8,14 @@ Users then don't have to deal with surprises such as "where is my saved image?"
 ## What could go wrong with a file operation ##
 - If it's a read operation, then all of these steps can go wrong:
   - the specified file/directory does not exist;
-  - the specified file/directory has a wrong type (e.g. user selects a file while you're expecting a directory, or vice versa);
+  - the specified file/directory has a wrong type (e.g., user selects a file while you're expecting a directory, or vice versa);
   - the specified file/directory is not readable.
 - If it's a write operation, then the following steps can go wrong:
   - the specified file/directory does not exist;
-  - the specified file/directory has a wrong type (e.g. user selects a file while you're expecting a directory, or vice versa);
+  - the specified file/directory has a wrong type (e.g., user selects a file while you're expecting a directory, or vice versa);
   - the specified file/directory is not writable.
   - the specified file does not have the correct suffix.
-- If it's a read AND write operation (e.g., session file), then all the steps above are prone to mistakes.
+- If it's a read AND write operation (e.g., specifying a session file), then all the steps above are prone to mistakes.
 
 ## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
