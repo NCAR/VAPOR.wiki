@@ -18,6 +18,15 @@ Users then don't have to deal with surprises such as "where is my saved image?"
   - the specified file does not have the correct suffix.
 - If it's a read AND write operation (e.g., specifying a session file), then all the steps above are prone to mistakes.
 
+
+## Robust file operations in VAPOR
+VAPOR has provided a convenient class, `FileOperationChecker`, for this purposes.
+Specifically, three static functions are provided to facilitate examining if a user input is ready for further file operations:
+1. `static bool DirectoryGoodToRead( const QString& filename )`.
+    - This function could be used to, for example, verify the default search path provided by the user.
+2. `static bool FileGoodToRead( const QString& filename )`.
+3. `static bool FileGoodToWrite( const QString& filename )`.
+
 ## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
 It then becomes the developer's responsibility to make sure a file operation does *not* go wrong. 
@@ -30,6 +39,3 @@ Here is a list of `QFileInfo` member functions that are particularly useful to e
 - `bool QFileInfo::isWritable() const`
 - `bool QFileInfo::isExecutable() const`
 - `QString QFileInfo::suffix() const`
-
-## Robust file read in practice
-We demonstrate a robust file read in the following code snippet. 
