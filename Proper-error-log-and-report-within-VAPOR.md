@@ -17,4 +17,4 @@ These macros differ from `SetErrMsg()` in that:
 - These macros will pop up a window box to report the error message.
 - The error message in the pop up window is the latest message recorded by `SetErrMsg()`, followed by an optional message passed into `MSG_ERR(M)`. (Stas, is this correct? )
 - The message passed into `MSG_ERR(M)` does not support formatted strings. 
-- The three macros have different characteristics. More specifically, (Stas, could you fill in here? )
+- The three macros have different characteristics. More specifically, blahblah (Stas, could you fill in here? )
