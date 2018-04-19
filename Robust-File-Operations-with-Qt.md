@@ -14,6 +14,7 @@ Users then don't have to deal with surprises such as "where is my saved image?"
 - If it's a write operation, then the following steps can go wrong:
   - the specified file/directory has a wrong type (e.g., user selects a file while you're expecting a directory, or vice versa);
   - the specified file/directory is not writable.
+  - the specified file/directory is not able to be created.
   - the specified file does not have the correct suffix.
 - If it's a read AND write operation (e.g., specifying a session file), then all the steps above are prone to mistakes.
 
