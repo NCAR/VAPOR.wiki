@@ -28,6 +28,7 @@ Here is a list of `QFileInfo` member functions that are particularly useful to e
 - `bool QFileInfo::isFile() const`
 - `bool QFileInfo::isReadable() const`
 - `bool QFileInfo::isWritable() const`
+- `bool QFileInfo::isExecutable() const`
 - `QString QFileInfo::suffix() const`
 
 ## Robust file read in practice
