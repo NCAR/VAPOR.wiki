@@ -3,9 +3,9 @@ Applications like VAPOR has a number of file operations.
 These operations could be specifying a data set to read, specifying an image file to write, and even taking in a path/file for a future use.
 Unfortunately, file operations tend to have a good chance to fail. 
 Thus, a good developer would take extra caution to make sure his file operations are robust.
-Users then don't have the surprises such as "where is my saved image?"
+Users then don't have to deal with surprises such as "where is my saved image?"
  
-## What could go wrong with a file operation
+## What could go wrong with a file operation ##
 - If it's a read operation, then all of these steps can go wrong:
   - the specified file/directory does not exist;
   - the specified file/directory has a wrong type (e.g. user selects a file while you're expecting a directory, or vice versa);
@@ -14,3 +14,16 @@ Users then don't have the surprises such as "where is my saved image?"
   - the specified file/directory does not exist;
   - the specified file/directory has a wrong type (e.g. user selects a file while you're expecting a directory, or vice versa);
   - the specified file/directory is not writable.
+  - the specified file does not have the correct suffix.
+
+## What infrastructure does QT have?
+QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
+It then becomes the developer's responsibility to make sure a file operation does *not* go wrong. 
+Here is a list of `QFileInfo` member functions that are particularly useful to examine the pitfalls in 
+[What could go wrong with a file operation](#What-could-go-wrong-with-a-file-operation).
+- `bool QFileInfo::exists() const`
+- `bool QFileInfo::isDir() const`
+- `bool QFileInfo::isFile() const`
+- `bool QFileInfo::isReadable() const`
+- `bool QFileInfo::isWritable() const`
+- `QString QFileInfo::suffix() const`
