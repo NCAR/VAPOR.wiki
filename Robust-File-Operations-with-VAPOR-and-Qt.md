@@ -26,7 +26,8 @@ Specifically, three static functions are provided to facilitate examining if a u
     - This function could be used to, for example, verify the default search path provided by the user.
 2. `static bool FileGoodToRead( const QString& filename )`.
 3. `static bool FileGoodToWrite( const QString& filename )`.
-4. `static bool FileHasCorrectSuffix( const QString& filename, const QString& correctSuffix )`.
+4. `static bool FileHasCorrectSuffix( const QString& filename, const QString& expectedSuffix )`.
+    - This function could be used to verify if the user input has the expected suffix.
 
 ## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
