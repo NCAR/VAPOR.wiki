@@ -28,6 +28,8 @@ Specifically, three static functions are provided to facilitate examining if a u
 3. `static bool FileGoodToWrite( const QString& filename )`.
 4. `static bool FileHasCorrectSuffix( const QString& filename, const QString& expectedSuffix )`.
     - This function could be used to verify if the user input has the expected suffix.
+5. `static QString GetLastErrorMessage()`
+    - This function returns the most recent file operation failure message.
 
 ## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
