@@ -21,15 +21,18 @@ Users then don't have to deal with surprises such as "where is my saved image?"
 
 ## Robust file operations in VAPOR
 VAPOR has provided a convenient class, `FileOperationChecker`, for this purposes.
-Specifically, three static functions are provided to facilitate examining if a user input is ready for further file operations:
+Specifically, four  static functions are provided to facilitate examining if a user input is ready for further file operations:
 1. `static bool DirectoryGoodToRead( const QString& filename )`.
     - This function could be used to, for example, verify the default search path provided by the user.
 2. `static bool FileGoodToRead( const QString& filename )`.
 3. `static bool FileGoodToWrite( const QString& filename )`.
 4. `static bool FileHasCorrectSuffix( const QString& filename, const QString& expectedSuffix )`.
     - This function could be used to verify if the user input has the expected suffix.
+
+Of course, the GUI programmer needs to deal with any failure returned by these functions (e.g., report to the user, roll back to the old value, etc.) Also, `FileOperationChecker` provides the following function to retrieve the most recent file operation failure message.
+
 5. `static QString GetLastErrorMessage()`
-    - This function returns the most recent file operation failure message.
+    
 
 ## What infrastructure does QT provide
 QT has an excellent class, [`QFileInfo`](https://doc.qt.io/archives/qt-4.8/qfileinfo.html) class, that tell us everything about a file. 
