@@ -1,1 +1,3 @@
-Welcome to the VAPOR wiki!
+Welcome to the VAPOR wiki! This page has information necessary for contributing code to VAPOR. 
+
+To start off, the general C++ conventions for VAPOR could be found [here](https://github.com/NCAR/VAPOR/wiki/Vapor-Coding-Convention). There are a few topics we pay extra attention to in VAPOR, specifically [error log](https://github.com/NCAR/VAPOR/wiki/Proper-error-log-and-report-within-VAPOR), [file operations](https://github.com/NCAR/VAPOR/wiki/Robust-File-Operations-with-VAPOR-and-Qt), and [GUI](https://github.com/NCAR/VAPOR/wiki/Robust-File-Operations-with-VAPOR-and-Qt). Finally, we use git [feature branch workflow](https://github.com/NCAR/VAPOR/wiki/Feature-Branch-Workflow-with-Github) to review code and accept pull requests. 
