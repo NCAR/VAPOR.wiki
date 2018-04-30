@@ -5,7 +5,8 @@ In the top level CMakeLists.txt change the following:
 - `set (CMAKE_BUILD_TYPE Debug)` **->** `set (CMAKE_BUILD_TYPE Release)`
 - `option (DIST_INSTALLER “...” OFF)` **->** `option (DIST_INSTALLER “...” ON)`
 
-Configure with CMake
+Configure with CMake in an empty build directory.
+
 Sometimes after running make, CPack will not load the configuration for which type of installer to build. You can either do this manually with `cpack -G <generator> .` or by rerunning `cmake .. && cpack .`
 
 ## OSX
