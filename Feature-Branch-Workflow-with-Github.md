@@ -2,22 +2,21 @@ The Vapor team decides to adopt a "feature branch" workflow using git. A more de
 
 ## Take-aways
 ### The "master" branch:
-- The "master" branch is always in a "ready to build" state. 
+- The "master" branch is always in a "ready to build" state.
+    - This means there is no compilation errors, nor warnings stemmed from VAPOR.
+    - There should also be no debugging statements, nor code being commented out (i.e., only comments explaining the program is allowed).
 - Anyone could/should start from the "master" branch to develop a new feature.
 
 ### The feature/fix branches
 - A new feature goes into a feature branch: the branch name describes what this feature is.
-- An issue fix goes into a feature branch too; the name of that branch should be issue_xxx where xxx is the issue number.
+- An issue fix goes into a feature branch too; the name of that branch should be `issue_xxx` where xxx is the issue number.
 - This feature branch is merged into "master" only if the new feature is complete and passed all necessary tests, and the code is cleaned to comply with the VAPOR coding convention.
-- It is the responsibility of the author of this feature branch to resolve any potential merge conflicts. 
+- It is the responsibility of the author of this feature branch to resolve any merge conflicts. 
 - This feature branch should be deleted once merged into the "master" branch.
 
-### The release branches
-- A release branch is forked from the master branch once a release decision is made.
-- No new features go into a release branch; only bug fixes get committed.
-- Use tags to label each actual release, e.g., V2.6RC0, V2.6, V2.6.1, etc.
-- A release branch is not removed after releases.
-- Note: important bug fixes that also affect the "master" branch should be merged back to "master."
+### The release tag
+- A release tag is applied on the master branch once a release decision is made.
+- This source code at this release state is also made available on Github's [code release page](https://github.com/NCAR/VAPOR/releases). 
 
 ### Use the "Pull Request" feature of Github to ease code review.
 - We have decided to use pull requests provided by Github to bring code from feature branches back to the master branch.
@@ -33,7 +32,7 @@ The Vapor team decides to adopt a "feature branch" workflow using git. A more de
 
 ## Best Practices:
 Large pull requests with lots of files impacted are difficult to review. A few things that will make this workflow run smoother:
-1. Always generate a GIT "issue" for any branches created. Don't simply create a new branch without an issue associated with it. Follow the naming convention "issue_###."
+1. Always generate a GIT "issue" for any branches created. Don't simply create a new branch without an issue associated with it. Follow the naming convention `issue_xxx`.
 2. Stay focused in the branch. Do not make changes that are not relevant to the associated issue. If you feel the need to make changes that aren't necessary for the specific issue (e.g. house cleaning) generate a new issue & branch specifically for that task.
 3. Resist the urge to change file names needlessly. These are difficult to track. If you do feel compelled to rename files, create a issue/branch for this purpose.
 
