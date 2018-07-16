@@ -4,6 +4,7 @@ The Vapor team decides to adopt a "feature branch" workflow using git. A more de
 ### The "master" branch:
 - The "master" branch is always in a "ready to build" state.
     - This means there is no compilation errors, nor warnings stemmed from VAPOR.
+        - As of July 2018, we decide to target warning free on two platforms: **macOS and Ubuntu Linux**. The reason is that all VAPOR team members have easy access to these two platforms.
     - There should also be no debugging statements, nor code being commented out (i.e., only comments explaining the program is allowed).
 - Anyone could/should start from the "master" branch to develop a new feature.
 
