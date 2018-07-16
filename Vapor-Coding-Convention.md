@@ -101,6 +101,19 @@ Debug/Comment
     #endif
     ```
         
-
-
+Miscellaneous
+============
+Here are miscellaneous points every developer should pay attention during the development cycle. 
+1. C-style cast should be avoided when the following criteria are met: 
+    1. It is applied on a pointer;
+    2. This pointer is pointing to a C++ object. 
+As an example, avoid writing code
+```c++
+WireFrameParams* p = (WireFrameParams*)GetActiveParams(); 
+```
+but write it the following way:
+```
+WireFrameParams* p = dynamic_cast<WireFrameParams*>(GetActiveParams());
+assert( p ); 
+```
 
