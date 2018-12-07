@@ -12,10 +12,10 @@ Sometimes after running make, CPack will not load the configuration for which ty
 ## OSX
 Make sure to install the 10.9 OS X SDK from the apple dev repositories.
 
-``` make && make installer ```
+``` make && cpack . ```
 
 ## Linux
-``` make && make linuxpreinstall && make installer ```
+``` make && make linuxpreinstall && cpack . ```
 
 ## Windows
 Make sure build type is set to **Release**
