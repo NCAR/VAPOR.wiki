@@ -7,6 +7,7 @@ In the top level CMakeLists.txt change the following:
 
 Configure with CMake in an empty build directory.
 
+## Note
 Sometimes after running make, CPack will not load the configuration for which type of installer to build. You can either do this manually with `cpack -G <generator> .` or by rerunning `cmake .. && cpack .`
 
 ## OSX
