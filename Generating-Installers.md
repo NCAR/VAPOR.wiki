@@ -10,6 +10,11 @@ Configure with CMake in an empty build directory.
 ## Note
 Sometimes after running make, CPack will not load the configuration for which type of installer to build. You can either do this manually with `cpack -G <generator> .` or by rerunning `cmake .. && cpack .`
 
+The `<generator>` for each OS is:
+
+- MacOS: DragNDrop
+- Linux: STGZ
+
 ## OSX
 Make sure to install the 10.9 OS X SDK from the apple dev repositories.
 
