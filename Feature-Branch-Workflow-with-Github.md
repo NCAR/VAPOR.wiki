@@ -29,6 +29,7 @@ The Vapor team decides to adopt a "feature branch" workflow using git. A more de
         - Under the "Pull request" tab on Github, click the green button "New pull request."
         - Select "issue_123" in the "Compare" box.
         - Then compare the two branches, resolve potential conflicts, and then submit a pull request.
+        - In the comments section reference the issue number by typing "#123"
     - Other developers review the pull request, and merge it when appropriate. The branch `issue_123` is deleted after a successful merge.
 
 ## Best Practices:
