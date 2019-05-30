@@ -22,7 +22,9 @@ void OldDVR()
 * **Platforms**: On each round of test, we should test on two of our very accessible platforms: **macOS** and **Ubuntu Linux**.
 
 ## Compiler Warnings
-* We agree on that warning are good indicators that the code could be improved, but haven't reached consensus on what level of strictness to adopt. One possible option is whatever `-Wall` includes.
+* Warning are good indicators that the code could be improved, so we should aim to achieve warning-free in VAPOR code, in both `RELEASE` and `DEBUG` compilation mode.
+* Warning suppression flags should be added with extreme caution and deliberate discussion.
+* Un-resolved warnings should be left in the code base on a case-by-case basis, and with extreme caution.
 *  **Platforms**: Whichever strictness level we adopt, we should target it on two of our very accessible platforms: **macOS** and **Ubuntu Linux**. 
 
 ## Github Issues
