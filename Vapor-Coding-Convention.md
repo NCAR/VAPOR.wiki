@@ -45,7 +45,7 @@ Source Files
    
     - The rational for this requirement is to make it obvious whether the clause is executed when stepping through the code with the debugger. The one exception to this rule is when the clause contains a control-flow statement with obvious side effects such as return or break.
   
-7. Limit all lines to 80 characters whenever possible. Avoid deeply nested clauses and limit the number of lines in function/method to approximately one "page".
+7. Limit all lines to 100 characters whenever possible. Avoid deeply nested clauses and limit the number of lines in function/method to approximately one "page".
 Use two space indentation or tabs. Be consistent throughout the file.
 
 8. Whenever possible, use templates to resolve data types like float, double, or vectors to make code as flexible as possible.
