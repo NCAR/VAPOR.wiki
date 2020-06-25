@@ -9,7 +9,7 @@ The Vapor team decides to adopt a "feature branch" workflow using git. A more de
 - Anyone could/should start from the "master" branch to develop a new feature.
 
 ### The feature/fix branches
-- A new feature goes into a feature branch: the branch name describes what this feature is.
+- A new feature goes into a feature branch: the branch name identifies the issue that is being fixed (ie a branch that fixes [issue #123](https://github.com/NCAR/VAPOR/pull/2300) may be named 'issue2300'.
 - An issue fix goes into a feature branch too; the name of that branch should be `issue_xxx` where xxx is the issue number.
 - This feature branch is merged into "master" only if the new feature is complete and passed all necessary tests, and the code is cleaned to comply with the VAPOR coding convention.
 - It is the responsibility of the author of this feature branch to resolve any merge conflicts. 
