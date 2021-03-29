@@ -21,7 +21,7 @@ VAPOR provides a set of macros for error reporting.
 
 These macros differ from `SetErrMsg()` in that:
 - These macros live in the "vapor GUI" side, but not in the "vapor core" side. Thus, an error occurred in the "vapor core" cannot be reported through these macros.
-- These macros will pop up a window box to report the error message.
+- These macros will pop up a window box to report the error message, along with all errors reported on the "vapor core" side, via MyBase::SetErrorMsg().
 - The error message in the pop up window is the latest message recorded by `SetErrMsg()`, followed by an optional message passed into `MSG_ERR(M)`. (Stas, is this correct? )
 - The message passed into `MSG_ERR(M)` does not support formatted strings. 
 - The three macros have different characteristics. More specifically, blahblah (Stas, could you fill in here? )
