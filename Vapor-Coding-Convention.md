@@ -116,4 +116,4 @@ but write it the following way:
 WireFrameParams* p = dynamic_cast<WireFrameParams*>(GetActiveParams());
 assert( p ); 
 ```
-
+2. Trailing return types should be avoided due to resistance to changes. 
