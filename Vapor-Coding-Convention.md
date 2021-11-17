@@ -101,6 +101,26 @@ Debug/Comment
     #endif
     ```
         
+Doxygen Documentation
+=====================
+All public functions and member objects need to be documented using Doxygen comments.  When documenting functions, these comments should include descriptions of input variables as well as a description of a return value.  Take the following public RenderParams function for example:
+
+    //! Specify the variable being used for color mapping
+    //! \param[in] string varName. If any \p varName is "0" it
+    //! will be quietly
+    //! set to the empty string, "".
+    //
+    virtual void SetColorMapVariableName(string varname);
+
+Public members such as tags in the RenderParams class also need to be documented with Doxygen style comments.  For example: 
+
+    //! If a renderer supports rotation about a point of origin,
+    //! this string identifies the parameter for the origin's
+    //! location on the X axis. 
+    static const string RenderParams::XOriginTag;
+
+See [this document](https://github.com/NCAR/VAPOR/wiki/Building-Doxygen-Documentation) for information on how to build Doxygen documentation.
+
 Miscellaneous
 ============
 Here are miscellaneous points every developer should pay attention during the development cycle. 
